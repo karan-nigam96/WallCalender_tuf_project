@@ -1,0 +1,23 @@
+.switcher {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.25s ease;
+  flex-shrink: 0;
+}
+
+.dot:hover {
+  transform: scale(1.2);
+}
+
+.active {
+  transform: scale(1.15);
+}

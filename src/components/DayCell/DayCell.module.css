@@ -1,0 +1,92 @@
+.cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  font-size: 13px;
+  font-weight: 400;
+  transition: background 0.15s ease, transform 0.12s ease, color 0.2s ease;
+  border: 1px solid transparent;
+  user-select: none;
+  min-width: 0;
+}
+
+.cell:hover {
+  transform: scale(1.08);
+}
+
+.num {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.empty {
+  aspect-ratio: 1;
+}
+
+/* State: today */
+.today {
+  font-weight: 700;
+  border-radius: 8px;
+  border: 1px solid;
+}
+
+/* State: range endpoints */
+.rangeStart,
+.rangeEnd {
+  font-weight: 700;
+  border-radius: 8px;
+  transform: scale(1.1);
+}
+
+.rangeStart:hover,
+.rangeEnd:hover {
+  transform: scale(1.12);
+}
+
+/* State: in range */
+.inRange {
+  border-radius: 2px;
+}
+
+/* State: weekend */
+.weekend {
+  opacity: 0.55;
+}
+
+/* State: has note indicator */
+.noteDot {
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  opacity: 0.85;
+}
+
+/* State: holiday */
+.holiday .num {
+  font-style: italic;
+}
+
+.holidayDot {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+  .num {
+    font-size: 11px;
+  }
+}

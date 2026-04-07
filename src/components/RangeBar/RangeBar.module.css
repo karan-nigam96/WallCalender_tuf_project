@@ -1,0 +1,57 @@
+.rangeBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  min-height: 44px;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  flex: 1;
+  min-width: 0;
+}
+
+.chip {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.arrow {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.duration {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.hint {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+.clearBtn {
+  background: transparent;
+  border: 1px solid;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+  letter-spacing: 0.04em;
+}
+
+.clearBtn:hover {
+  opacity: 0.7;
+}

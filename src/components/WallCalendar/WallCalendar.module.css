@@ -1,0 +1,96 @@
+.root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px 40px;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 980px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Top bar ── */
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px;
+}
+
+.topTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 12px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  transition: color 0.5s;
+}
+
+/* ── Card ── */
+.card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: background 0.5s ease;
+}
+
+/* ── Card body: side-by-side on desktop ── */
+.body {
+  display: flex;
+  flex-direction: column;
+  transition: opacity 0.32s ease, transform 0.32s ease;
+}
+
+.flipping {
+  opacity: 0;
+  transform: rotateX(6deg) scale(0.98);
+  pointer-events: none;
+}
+
+/* ── Right panel ── */
+.rightPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 20px 20px;
+  flex: 1;
+  min-width: 0;
+  transition: background 0.5s ease;
+}
+
+/* ── Footer ── */
+.footer {
+  font-size: 11px;
+  text-align: center;
+  letter-spacing: 0.06em;
+  opacity: 0.5;
+  transition: color 0.5s;
+}
+
+/* ── Desktop layout ── */
+@media (min-width: 700px) {
+  .body {
+    flex-direction: row;
+    min-height: 500px;
+  }
+
+  .rightPanel {
+    padding: 28px 28px 24px;
+    overflow-y: auto;
+  }
+}
+
+/* ── Mobile ── */
+@media (max-width: 699px) {
+  .root {
+    padding: 16px 12px 32px;
+  }
+
+  .rightPanel {
+    padding: 18px 16px 16px;
+    gap: 14px;
+  }
+}
